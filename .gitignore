@@ -1,0 +1,36 @@
+# Node.js / VitePress
+node_modules/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# PHP / Composer (если будете использовать)
+vendor/
+.phpunit.result.cache
+
+# Переменные окружения
+.env
+.env.local
+.env.*.local
+
+# IDE и редакторы
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Системные файлы ОС
+.DS_Store
+Thumbs.db
+Desktop.ini
+.env.*
+!.env.example
+data/
+*_token
+.*_token
+*.pem
+*.key

@@ -1,0 +1,17 @@
+{
+  "devDependencies": {
+    "markdown-it-mathjax3": "^4.3.2",
+    "vitepress": "^1.6.4"
+  },
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:validate": "node scripts/validate-frontmatter.mjs",
+    "docs:check": "node scripts/check-docs.mjs --strict",
+    "docs:fix-dollars": "node scripts/fix-php-dollars.mjs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "docs:ru:audit": "node scripts/sync-ru-parity.mjs --dry-run",
+    "docs:ru:sync": "node scripts/sync-ru-parity.mjs --batch",
+    "docs:ru:sync:fresh": "node scripts/sync-ru-parity.mjs --batch --no-cache"
+  }
+}
